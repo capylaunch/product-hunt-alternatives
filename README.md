@@ -1,9 +1,9 @@
 <h1 align="center">Product Hunt Alternatives</h1>
 
-<p align="center"><b>140 places to launch and list your startup, SaaS or AI tool.</b><br>Launch platforms, directories, AI tool lists, communities, writing and design sites. Every site with its <b>DR4</b> and <b>DR3</b> score side by side.</p>
+<p align="center"><b>141 places to launch and list your startup, SaaS or AI tool.</b><br>Launch platforms, directories, AI tool lists, communities, writing and design sites. Every site with its <b>DR4</b> and <b>DR3</b> score side by side.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/places-140-e8772e?style=flat-square" alt="140 places">
+  <img src="https://img.shields.io/badge/places-141-e8772e?style=flat-square" alt="141 places">
   <img src="https://img.shields.io/badge/scores-DR4%20%2B%20DR3-1f6feb?style=flat-square" alt="DR4 and DR3 scores">
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-1f8a4c?style=flat-square" alt="PRs welcome"></a>
   <img src="https://img.shields.io/badge/license-CC%20BY%204.0-8b8b8b?style=flat-square" alt="CC BY 4.0 license">
@@ -21,7 +21,7 @@ You built the thing. Now where do you post it? This is a free, community list ke
 - [Start here](#start-here)
 - [The main launch platforms, compared](#the-main-launch-platforms-compared)
 - [Launch platforms](#launch-platforms) <sub>43</sub>
-- [SaaS and software directories](#saas-and-software-directories) <sub>34</sub>
+- [SaaS and software directories](#saas-and-software-directories) <sub>35</sub>
 - [AI tool directories](#ai-tool-directories) <sub>20</sub>
 - [Startup databases, deals and marketplaces](#startup-databases-deals-and-marketplaces) <sub>18</sub>
 - [Writing and publishing](#writing-and-publishing) <sub>10</sub>
@@ -126,7 +126,7 @@ Daily or weekly launch boards. Most offer a free route with a queue or a badge, 
 
 ## SaaS and software directories
 
-<sub>34 places · sorted by DR4</sub>
+<sub>35 places · sorted by DR4</sub>
 
 Lasting listings that people browse when they compare tools. Review sites like G2 and Capterra work best once you have a few customers.
 
@@ -163,6 +163,7 @@ Lasting listings that people browse when they compare tools. Review sites like G
 - <img src="https://www.google.com/s2/favicons?domain=techtrendin.com&sz=32" width="16" height="16" alt=""> **[TechTrendin](https://techtrendin.com)** `DR4 1` `DR3 38`
 - <img src="https://www.google.com/s2/favicons?domain=versily.com&sz=32" width="16" height="16" alt=""> **[Versily](https://versily.com)** `DR4 0.5` `DR3 67`
 - <img src="https://www.google.com/s2/favicons?domain=tools.rodeo&sz=32" width="16" height="16" alt=""> **[Tools Rodeo](https://tools.rodeo)** `DR4 0` `DR3 38`
+- <img src="https://www.google.com/s2/favicons?domain=codetrendy.com&sz=32" width="16" height="16" alt=""> **[CodeTrendy](https://codetrendy.com/)** - startups, dev tools and online products
 - <img src="https://www.google.com/s2/favicons?domain=trustpilot.com&sz=32" width="16" height="16" alt=""> **[Trustpilot](https://www.trustpilot.com)** - customer reviews
 
 ## AI tool directories
